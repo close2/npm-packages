@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.5
+
+- Update the syntax coloring for Toit: support `statemachine`.
+
 ## 0.4.4
 
 - Update the syntax coloring for Toit: statements at the top level, map accesses
